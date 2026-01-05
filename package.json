@@ -1,0 +1,24 @@
+{
+  "name": "dnd-trello",
+  "version": "1.0.0",
+  "description": "Trello drag and drop",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "webpack serve --mode development --open",
+    "build": "webpack --mode production",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@babel/eslint-parser": "^7.22.0",
+    "copy-webpack-plugin": "^11.0.0",
+    "css-loader": "^6.7.3",
+    "eslint": "^8.0.0",
+    "gh-pages": "^6.3.0",
+    "html-webpack-plugin": "^5.5.0",
+    "style-loader": "^3.3.2",
+    "webpack": "^5.75.0",
+    "webpack-cli": "^5.0.1",
+    "webpack-dev-server": "^4.11.1"
+  },
+  "license": "MIT"
+}
